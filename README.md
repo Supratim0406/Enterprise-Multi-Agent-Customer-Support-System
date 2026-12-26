@@ -594,6 +594,8 @@ The production deployment target uses Amazon ECS Fargate.
 | Amazon CloudWatch | Logs and metrics |
 
 ### Deployment Flow
+<img width="1421" height="803" alt="image" src="https://github.com/user-attachments/assets/b63dd6bc-7859-462b-ab64-2af806c0d70f" />
+
 
 ```mermaid
 flowchart TD
