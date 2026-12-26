@@ -1,4 +1,5 @@
 # Enterprise Multi-Agent Customer Support System
+<img width="1141" height="775" alt="image" src="https://github.com/user-attachments/assets/10233bdc-6b04-4c78-b5e7-936fbb0167e8" />
 
 An enterprise-oriented AI customer support platform built with **FastAPI, LangGraph, Amazon Bedrock, NeMo Guardrails, Amazon RDS PostgreSQL, Amazon S3 and Pinecone**.
 
